@@ -1,0 +1,112 @@
+1.Uchta sondan maksimalini topish
+Funksiya 3 ta son qabul qiladi. if shartlari yordamida qaysi biri katta ekanligini tekshirib, o‘sha sonni qaytaradi.
+
+def maksimum(a, b, c):
+    if a >= b and a >= c:
+        return a
+    elif b >= a and b >= c:
+        return b
+    else:
+        return c
+
+print(maksimum(10, 25, 15))
+
+2.Ro‘yxat elementlari yig‘indisi (sum ishlatmasdan)
+Ro‘yxatdagi sonlarni bittadan olib, maxsus o‘zgaruvchiga qo‘shib boramiz (+=).
+def yigindi(nums):
+    natija = 0
+
+    for son in nums:
+        natija += son
+
+    return natija
+
+print(yigindi([8, 2, 3, 0, 7]))
+
+3. Ro‘yxat elementlari ko‘paytmasi
+Boshlang‘ich qiymat 1 bo‘ladi. Har bir sonni unga ko‘paytirib boramiz.
+def kopaytma(nums):
+    return result
+print(kopaytma([8, 2, 3, -1, 7]))
+
+def kopaytma(nums):
+    result = 1
+
+    for son in nums:
+        result *= son
+
+    return result
+
+print(kopaytma([8, 2, 3, -1, 7]))
+
+4. Matnni teskari qilish
+Satrni slicing ([::-1]) yordamida teskari aylantiramiz.
+
+def teskari(matn):
+    return matn[::-1]
+
+print(teskari("1234abcd"))
+
+def teskari(matn):
+    return matn[::-1]
+
+print(teskari("1234abcd"))
+
+5. Bosh va kichik harflar sonini aniqlash
+
+Har bir belgini tekshiramiz. .isupper() bosh harfni, .islower() kichik harfni aniqlaydi.
+def harf_soni(matn):
+    katta = 0
+    kichik = 0
+
+print(harf_soni("The quick Brow Fox"))
+
+def harf_soni(matn):
+    katta = 0
+    kichik = 0
+
+    for harf in matn:
+        if harf.isupper():
+            katta += 1
+        elif harf.islower():
+            kichik += 1
+
+    return katta, kichik
+
+print(harf_soni("The quick Brow Fox"))
+
+6. Palindrom tekshirish
+So‘zni teskari qilib, asl holati bilan solishtiramiz. Agar teng bo‘lsa — palindrom.
+def palindrom(soz):
+print(palindrom("казак"))
+
+def palindrom(soz):
+    if soz == soz[::-1]:
+        return True
+    else:
+        return False
+
+print(palindrom("kazak"))
+print(palindrom("python"))
+
+7.Bank omonati (10% yillik)
+Har yili pul 10% ga oshadi. Foiz qo‘shib boriladi.
+Formula:
+yangi_summa = summa * 1.10
+
+def bank(summa, yil):
+    return summa
+
+print(bank(1000, 2))
+
+def bank(summa, yil):
+    for i in range(yil):
+        summa = summa * 1.10
+
+    return summa
+
+print(bank(1000, 2))
+
+
+
+
